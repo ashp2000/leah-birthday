@@ -1,6 +1,7 @@
 // Personalize this file, then run npm run build to update the website.
 export const birthday = {
   name: 'Leah',
+  heroPhoto: 'first.jpeg',
   subtitle: 'The world is a little brighter with you in it.',
   greeting: 'A little corner of the internet, filled with a whole lot of love. Today, it’s all about you.',
   letter: ['Dear Leah,', 'Here’s to another year of little adventures, big dreams, and the kind of laughter that makes your cheeks hurt.', 'May this next chapter bring you beautiful surprises, people who make you feel at home, and a thousand tiny reasons to smile. You deserve all the lovely things life has waiting for you.', 'Keep being wonderfully, unapologetically you. Happy birthday!'],
